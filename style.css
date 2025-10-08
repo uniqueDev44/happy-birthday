@@ -1,0 +1,79 @@
+body{
+  text-align: center;
+  font-family: 'Happy Monkey', cursive;
+  background: linear-gradient(#a2d2ff, #ffafcc);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, p{
+   text-shadow: 0 0 1px black;
+}
+h3{
+  width: 400px;
+}
+
+.gift{
+  margin: 0 auto;
+}
+
+#bff-img{
+  width: 150px;
+  border-radius: 50%;
+  border: 6px solid #EFB0C9;
+}
+h2, h4{
+  background: #EFB0C9;
+
+}
+.header{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.bday-age, .bday-date{
+  padding: 5px 10px;
+  margin: 10px;
+}
+.gift-img{
+  width: 400px;
+  height: 400px;
+  border-radius: 5px;
+  background-image: url('images/premium_photo-1667343251614-9ad053254a3c.avif');
+  background-size: cover;
+}
+
+#gift-img-happy:hover{
+  background-image: url('images/Happy Seinfeld GIF.gif');
+  background-size: cover;
+}
+
+#gift-img-reaction:hover{
+  background-image: url('images/giphy.gif');
+}
+
+#gift-img-gorgeous:hover{
+  background-image: url('images/gorgeous.gif');
+}
+
+#gift-img-beautiful:hover{
+  background-image: url('images/beautiful-1.gif');
+}
+
+#gift-img-money:hover{
+  background-image: url('images/Make It Rain Money GIF.gif');
+}
+
+#gift-img-cheers{
+  height: 200px;
+  margin-bottom: 30px;
+}
+
+#gift-img-cheers:hover{
+  background-image: url('images/cheers.gif');
+}
